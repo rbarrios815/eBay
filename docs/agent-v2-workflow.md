@@ -51,7 +51,7 @@ Process:
 2. eBay creates draft listings from each 6-photo group.
 3. Agent opens eBay drafts and inspects the 6 attached photos directly when possible.
 4. Agent records draft URL, draft ID, draft status, and matching spreadsheet row.
-5. Agent improves title, description, category, condition notes, [item specifics](#item-specifics-required-on-every-authorized-die-cast-draft), price, shipping assumptions, and SKU/custom label suggestions.
+5. Agent improves title, description, category, condition notes, [item specifics](#item-specifics-required-on-every-authorized-die-cast-draft), price, [Best Offer minimum](#best-offer-minimum-for-every-offer-enabled-listing), shipping assumptions, and SKU/custom label suggestions.
 6. Agent researches pricing once per item unless marked `RESEARCH_REDO`.
 7. Agent writes proposed changes into the spreadsheet.
 8. ChatGPT reads proposed changes to Ricky for approval.
@@ -59,6 +59,13 @@ Process:
 10. Publishing requires a separate explicit approval.
 
 Do not require Google Drive unless eBay draft photos cannot be inspected clearly.
+
+## Best Offer minimum for every offer-enabled listing
+
+- For every authorized fixed-price draft with **Allow offers** enabled, set **Minimum offer** to **85% of its Buy It Now price** (15% below list), rounded to the nearest cent. Example: a $29.99 list price gets a **$25.49** minimum.
+- **Leave Auto accept off.** The minimum screens out lower offers; it does not authorize accepting, countering, or sending any offer.
+- Apply this to new and existing authorized drafts, including singles, bundles, and quantity listings. If the list price changes, recompute the minimum in the same edit. If offers are off, leave them off; this rule does not enable offers.
+- Reopen the draft to verify the list price, offer setting, minimum, and that auto-accept is off. If eBay cannot save the intended minimum, report the blocker instead of choosing another number. Do not apply this retroactively to live listings without separate approval or publish drafts.
 
 ## Item specifics required on every authorized die-cast draft
 
