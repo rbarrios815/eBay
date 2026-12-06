@@ -30,6 +30,15 @@ https://docs.google.com/spreadsheets/d/1CI763tMOFvOVLYN5QFjScOXnFAaT7idYZdAG9bQv
 
 If working from the older tracker, read its `AGENT_CONTROL`, `UNIVERSAL_EBAY_AGENT_RULES`, `SYSTEM_CONTRACT`, `AGENT_FORM_FILL_RUNBOOK`, `AGENT_FORM_FILL_QUEUE`, `ITEMS`, and `DRAFT_RECONCILIATION` first.
 
+## Photo inventory before bundle and listing work
+
+When the owner requests an inventory-first intake, use the `PHOTO_INVENTORY` tab in the V2 tracker before the draft workflow below.
+
+1. Record one row per photographed package, with an intake ID, the layout position, model, and the photo references in the tracker. Treat repeated views and front/back photos of one position as evidence for the same row, not additional inventory.
+2. Flag uncertain variants and possible matches in `ITEMS` for reconciliation. An observed package is not new stock by default. Keep the existing SKU when the same physical unit is confirmed; add or adjust stock only after confirming which units are new. Keep the photo intake separate from quantities available to sell.
+3. Finish the identification pass and verify coverage before researching bundles. Record sold evidence and candidate bundles in `MARKET_RESEARCH` and `BUNDLE_OPPORTUNITIES`; the owner chooses what to bundle. Do not treat a photo-intake row as authorization to create a draft or publish a listing.
+4. Keep live inventory, photo links, and account details in the tracker or seller tools, not in this public repository.
+
 ## New-item draft workflow
 
 Ricky uses eBay Photo Upload, not bulk upload, and tells eBay to create one item per 6 photos.
