@@ -1,6 +1,6 @@
 # Agent V2 Workflow — eBay Photo Upload Drafts + Live Listing Audit
 
-Updated: 2026-06-15
+Updated: 2026-12-06
 
 ## Goal
 
@@ -51,7 +51,7 @@ Process:
 2. eBay creates draft listings from each 6-photo group.
 3. Agent opens eBay drafts and inspects the 6 attached photos directly when possible.
 4. Agent records draft URL, draft ID, draft status, and matching spreadsheet row.
-5. Agent improves title, description, category, condition notes, item specifics, price, shipping assumptions, and SKU/custom label suggestions.
+5. Agent improves title, description, category, condition notes, [item specifics](#item-specifics-required-on-every-authorized-die-cast-draft), price, shipping assumptions, and SKU/custom label suggestions.
 6. Agent researches pricing once per item unless marked `RESEARCH_REDO`.
 7. Agent writes proposed changes into the spreadsheet.
 8. ChatGPT reads proposed changes to Ricky for approval.
@@ -59,6 +59,20 @@ Process:
 10. Publishing requires a separate explicit approval.
 
 Do not require Google Drive unless eBay draft photos cannot be inspected clearly.
+
+## Item specifics required on every authorized die-cast draft
+
+Open **Item specifics**, expand **Show more**, and review every field in the selected category. Fill **all applicable, verifiable** fields, not just the required ones. Start with Required (including **Brand**), then Required Soon/Recommended, then Additional fields. A detail in the title or description does not replace its structured field.
+
+- **Brand, Vehicle Make, Model, and Vehicle Type:** Brand is the toy brand (e.g., Hot Wheels); Vehicle Make is the actual vehicle maker when supported, not the toy brand or sponsor. Model is the verified casting name. Use the correct vehicle type (car, truck, etc.). For fantasy castings, do not invent a real-world make, model year, or license.
+- **Scale, Series, Vehicle Year, and Year of Manufacture:** Verify the exact release. Series is the toy line or set. Vehicle Year is the year of the vehicle depicted; Year of Manufacture is the year this toy was made, when established. A copyright date, casting date, series release year, or model year is not proof of manufacture year. Do not assume every casting is 1:64.
+- **Material, Color, and Character Family:** Use the material and predominant color(s) of the toy, not the card art. Enter Character Family only for a verified franchise when applicable; sponsors and liveries are not character families.
+- **Other available fields:** Review MPN, UPC/GTIN, collector or set number, theme, country of manufacture, and features (e.g., Real Riders, Metal/Metal, special variant, original packaging). Use these only when supported by the exact item; do not treat a collector number as an MPN or claim a rare variant or factory error without evidence. Record observable car and packaging condition separately.
+- **Lots and quantity listings:** Use only shared values for the lot, or truthful multi-select or mixed values where eBay supports them. List the exact contents and per-car differences in the description. Do not label an entire lot with a feature that only one member has. Use a quantity listing only for units that match the listed version and stated condition.
+
+Check the exact item's photos (including card and base markings), the matched inventory row, and reliable exact-variant references as needed. Verify or correct any eBay prefill and never copy a value from a lookalike. Leave unsupported optional fields blank; use “Does not apply” only if it is accurate and permitted. If a required value cannot be verified, flag it as a blocker, save only if the form allows, and do not mark the draft ready. Reopen the saved draft, verify the populated fields persisted, and record filled fields and unresolved gaps with a short reason in the private tracker or handoff. These rules do not authorize publishing or editing live listings.
+
+Reference: [eBay Seller Center: Item specifics](https://www.ebay.com/sellercenter/listings/item-specifics).
 
 ## Live / already-posted listing audit workflow
 
