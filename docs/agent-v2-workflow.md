@@ -41,6 +41,8 @@ When the owner requests an inventory-first intake, use the `PHOTO_INVENTORY` tab
 
 ## New-item draft workflow
 
+For any authorized draft shipping edit, follow the [draft shipping policy](draft-shipping-policy.md). It covers buyer-paid calculated shipping, packed measurements, and verification without editing shared account policies.
+
 Ricky uses eBay Photo Upload, not bulk upload, and tells eBay to create one item per 6 photos.
 
 Process:
