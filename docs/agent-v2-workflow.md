@@ -1,6 +1,6 @@
 # Agent V2 Workflow — eBay Photo Upload Drafts + Live Listing Audit
 
-Updated: 2026-12-06
+Updated: 2026-12-07
 
 ## Goal
 
@@ -56,9 +56,19 @@ Process:
 7. Agent writes proposed changes into the spreadsheet.
 8. ChatGPT reads proposed changes to Ricky for approval.
 9. Agent edits eBay only after Ricky approves the proposed changes.
-10. Publishing requires a separate explicit approval.
+10. Reopen and [verify saved draft prices](#verify-saved-draft-prices-before-marking-ready) before marking drafts ready.
+11. Publishing requires a separate explicit approval.
 
 Do not require Google Drive unless eBay draft photos cannot be inspected clearly.
+
+## Verify saved draft prices before marking ready
+
+Apply this check to every authorized new draft, and repeat it whenever a draft's price, format, or offer settings change. **Draft saved** does not mean **ready for owner review**.
+
+1. Match the draft ID and photos to the exact tracker row or approved bundle. Confirm the variant, packaging, condition, and quantity. Use the approved price for that exact match. If the tracker says **Hold price**, or the match or price is uncertain, leave any new price blank if eBay allows it, record **Needs price** and the reason, and move on to the next authorized draft. Never guess, borrow a lookalike's price, or clear an existing price without approval.
+2. After saving, reopen the same draft in Seller Hub. For fixed-price drafts, verify the visible **Buy It Now** format and a nonblank saved item price that matches the approved amount, excluding shipping. For quantity listings, check the approved per-unit price; for a bundle, check the price for the whole lot. If offers are enabled, also verify the minimum is 85% of list, rounded to cents, and auto-accept is off. Do not count an auction starting bid as a Buy It Now price.
+3. Record the observed price and format in the private tracker or `DRAFT_AUDIT`, with the draft URL or ID and verification date. Do not mark ready until the price check and other required draft checks pass. If the price is blank, wrong, or cannot be verified, record the specific blocker with the draft link. A tracker recommendation, generated price, save message, or price typed into a form is not proof of the price saved in eBay.
+4. Report results by distinct draft ID: **verified Buy It Now prices**, **missing prices**, and **not verified**; call out confirmed auctions and saved-price mismatches separately so counts reconcile to the batch total. List draft links for exceptions. A draft with open blockers stays unpublished; all existing edit and publishing approval rules still apply.
 
 ## Best Offer minimum for every offer-enabled listing
 
