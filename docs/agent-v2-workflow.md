@@ -39,6 +39,14 @@ When the owner requests an inventory-first intake, use the `PHOTO_INVENTORY` tab
 3. Finish the identification pass and verify coverage before researching bundles. Record sold evidence and candidate bundles in `MARKET_RESEARCH` and `BUNDLE_OPPORTUNITIES`; the owner chooses what to bundle. Do not treat a photo-intake row as authorization to create a draft or publish a listing.
 4. Keep live inventory, photo links, and account details in the tracker or seller tools, not in this public repository.
 
+## Resume the draft queue with `continue`
+
+When Ricky says exactly `continue` (case-insensitive, ignoring surrounding whitespace) in the authorized eBay draft session, resume the existing draft queue without asking him to restate the brief. Read the current main-branch runbook and the private tracker, including `MASTER_LISTING_PLAN`, `DRIVE_PHOTO_INTAKE`, and the last saved draft IDs or blockers. Check the current Drive folder contents if that is the authorized photo source; don't assume files were uploaded or that one folder means one draft.
+
+- Resume at the next eligible, unfinished draft; match its exact SKU, card/release, condition, and approved quantity to any existing draft before creating one. Preserve progress and skip verified drafts unless instructed to revisit them. If a folder is incomplete or ambiguous, record precisely what is missing and continue with other eligible drafts.
+- For copies of the same die-cast release, separate condition groups when packaging wear differs materially. Use a single representative clean item's upright front as the cover and its back/detail photos for a matching-condition multi-quantity draft; price is per car. Use the actual worn copy's front, back and damage close-up for its separate quantity-one draft. An inventory group/count photo is not a sales photo and does not authorize a bundle. Only create a lot when the private plan explicitly calls for a lot, with a quantity of one per complete lot.
+- Follow the saved pricing approvals and shipping, offers, item specifics, and gallery checks below. Reopen each completed draft and record its ID/link, visible saved price, quantity and condition, and photo verification. Report completed drafts and remaining exceptions. `continue` resumes already authorized draft work; it is not permission to publish, touch live listings, or override a separate approval requirement.
+
 ## New-item draft workflow
 
 For any authorized draft shipping edit, follow the [draft shipping policy](draft-shipping-policy.md). It covers buyer-paid calculated shipping, packed measurements, and verification without editing shared account policies.
