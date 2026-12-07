@@ -49,7 +49,7 @@ Process:
 
 1. Ricky uploads photos through eBay Photo Upload.
 2. eBay creates draft listings from each 6-photo group.
-3. Agent opens eBay drafts and inspects the 6 attached photos directly when possible.
+3. Agent opens each eBay draft and checks every attached photo in the eBay gallery, following the [photo orientation check](#photo-orientation-check-in-ebay).
 4. Agent records draft URL, draft ID, draft status, and matching spreadsheet row.
 5. Agent improves title, description, category, condition notes, [item specifics](#item-specifics-required-on-every-authorized-die-cast-draft), price, [Best Offer minimum](#best-offer-minimum-for-every-offer-enabled-listing), shipping assumptions, and SKU/custom label suggestions.
 6. Agent researches pricing once per item unless marked `RESEARCH_REDO`.
@@ -90,6 +90,13 @@ Open **Item specifics**, expand **Show more**, and review every field in the sel
 Check the exact item's photos (including card and base markings), the matched inventory row, and reliable exact-variant references as needed. Verify or correct any eBay prefill and never copy a value from a lookalike. Leave unsupported optional fields blank; use “Does not apply” only if it is accurate and permitted. If a required value cannot be verified, flag it as a blocker, save only if the form allows, and do not mark the draft ready. Reopen the saved draft, verify the populated fields persisted, and record filled fields and unresolved gaps with a short reason in the private tracker or handoff. These rules do not authorize publishing or editing live listings.
 
 Reference: [eBay Seller Center: Item specifics](https://www.ebay.com/sellercenter/listings/item-specifics).
+
+## Photo orientation check in eBay
+
+- Check every photo in the draft’s **Photos & Video** gallery, including the cover photo, detail shots, and each bundle photo. Open the full preview if the thumbnail is too small to judge.
+- Rotate sideways or upside-down images so the item appears naturally oriented and packaging text is upright where applicable. Use eBay’s photo editor or upload a corrected copy if the editor is unavailable. Keep the chosen cover photo and photo order.
+- Save the draft, reopen it, and verify every photo’s orientation in eBay. Verify the cover image in the gallery too. A preview in Drive or on the phone does not establish how eBay displays it.
+- If any photo cannot be checked or corrected, record the affected photo and the blocker in the private tracker or handoff. Keep the draft pending review until the gallery passes this check.
 
 ## Live / already-posted listing audit workflow
 
