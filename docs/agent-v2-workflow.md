@@ -47,6 +47,15 @@ When Ricky says exactly `continue` (case-insensitive, ignoring surrounding white
 - For copies of the same die-cast release, separate condition groups when packaging wear differs materially. Use a single representative clean item's upright front as the cover and its back/detail photos for a matching-condition multi-quantity draft; price is per car. Use the actual worn copy's front, back and damage close-up for its separate quantity-one draft. An inventory group/count photo is not a sales photo and does not authorize a bundle. Only create a lot when the private plan explicitly calls for a lot, with a quantity of one per complete lot.
 - Follow the saved pricing approvals and shipping, offers, item specifics, and gallery checks below. Reopen each completed draft and record its ID/link, visible saved price, quantity and condition, and photo verification. Report completed drafts and remaining exceptions. `continue` resumes already authorized draft work; it is not permission to publish, touch live listings, or override a separate approval requirement.
 
+## Reserve bundle inventory before setting listing quantities
+
+A bundle is a different way to sell **existing physical inventory**, not additional stock. Before any affected draft is marked ready:
+
+1. In the private tracker, reconcile the physical units against the confirmed bundle photos and exact release/condition. Cross-reference each component's intake ID or explicitly verified allocation and source SKU/folder. A physical unit can be allocated to one sellable listing only. Do not infer identity from matching color, a folder name, or a repeated photo.
+2. Once the owner confirms the lineup and the exact units are matched, reserve those units to the bundle in the same tracker update that reduces their available-to-sell single quantities. Leave the physical count unchanged. Treat a bundle as one listing unit per complete set; do not use the number of cars inside the set as the listing quantity. Check reservations across other bundles, drafts, and active listings.
+3. Before saving or reopening affected drafts, reconcile each saved quantity to the net available stock. If the lineup is proposed but not confirmed, log the pending overlap and hold the affected quantity decision; keep working on unrelated drafts. If a reservation conflicts with a live listing, flag it for owner approval and do not change the live listing under `continue`. Never publish while quantities conflict.
+4. Keep the exact car IDs, folder links, reservation status, and exceptions in the private tracker; do not put account or inventory records in this public runbook.
+
 ## New-item draft workflow
 
 For any authorized draft shipping edit, follow the [draft shipping policy](draft-shipping-policy.md). It covers buyer-paid calculated shipping, packed measurements, and verification without editing shared account policies.
