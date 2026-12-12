@@ -1,6 +1,6 @@
 # Agent V2 Workflow — eBay Photo Upload Drafts + Live Listing Audit
 
-Updated: 2026-12-07
+Updated: 2026-12-12
 
 ## Goal
 
@@ -38,6 +38,18 @@ When the owner requests an inventory-first intake, use the `PHOTO_INVENTORY` tab
 2. Flag uncertain variants and possible matches in `ITEMS` for reconciliation. An observed package is not new stock by default. Keep the existing SKU when the same physical unit is confirmed; add or adjust stock only after confirming which units are new. Keep the photo intake separate from quantities available to sell.
 3. Finish the identification pass and verify coverage before researching bundles. Record sold evidence and candidate bundles in `MARKET_RESEARCH` and `BUNDLE_OPPORTUNITIES`; the owner chooses what to bundle. Do not treat a photo-intake row as authorization to create a draft or publish a listing.
 4. Keep live inventory, photo links, and account details in the tracker or seller tools, not in this public repository.
+
+## Drive-first bin workflow (use for a new die-cast bin)
+
+This is the Drive intake route. It replaces the eBay Photo Upload step for a bin the owner has asked Scout to intake through Drive. The eBay Photo Upload route still applies to other work. Use the private tracker's NEXT BIN QUEUE as the handoff; keep account data, photos, prices and physical inventory out of this public runbook.
+
+**Owner: lay out → approve → upload.** Lay the bin out in numbered rows on one surface. Send one overhead photo, or two nonoverlapping strips and say the count; label any zooms, alternate angles or backs as views of the same strip. Keep the layout in place until Scout returns the count and a proposed plan. Approve or adjust the plan in one pass. Photograph one approved group at a time: all actual fronts together first, then backs, variant detail or damage if useful. For a single do front/back and relevant condition. Use the direct numbered Drive link from Scout; keep the group together in a small staging area until Scout confirms the correct shots arrived, then store it with its listing ID. A slow upload is not a missing photo; do not reshoot until camera roll, Drive, and other likely folders have been checked.
+
+**Scout: associate each package before allocating it.** Compare the original source photos before using crops, file counts or titles. Give one stable unit ID per package (bin–strip–row–position) and one known storage location. Do not add another ID for a repeat angle; do not merge lookalikes across explicitly disjoint strips. Capture collector number, toy code/UPC when visible, short/long card, color/wheels, and condition; flag uncertainty instead of guessing. Every unit belongs to exactly one proposed lot/single, an existing active/draft/sold allocation, or a named exception. Approved lot quantity is the number of complete lots, not the number of cars. In a replan, supersede old reservations in the same tracker pass. Check exact seller and existing allocations/available quantities before making duplicate folders or requesting photo work. Distinguish physical location, folder contents, and eBay status; none proves the others. Price once from sold comps, record condition and shipping notes, create one folder per canonical listing, and verify the actual uploaded gallery and selected cover. Mark only conflict-free, already authorized rows READY. Specify the smallest missing fact on a HOLD row and work the rest; do not ask for the whole inventory again.
+
+**Work: `continue`.** In the authorized signed-in draft session, read the private queue first. Work only READY rows, using the stable row key and verified seller as the deduplication key; resume saved IDs instead of creating another. Verify exact cover/other photos, price and offer rules, quantity, buyer-paid calculated shipping, condition, and applicable item specifics. Save, reopen, and write the draft ID/link, the observed price, quantity, gallery result, and timestamp back to the same row. Mark SAVED VERIFIED, or record the precise blocker and proceed to the next READY row. Confirm the storefront from the signed-in seller identity, not a remembered browsing tab. If no READY rows remain, report that once without repeating checks on HOLD or SKIP rows. Do not publish, alter live stock, or bypass prior approval requirements.
+
+**Close the bin.** Reconcile one row per physical unit against draft IDs, live item IDs and quantities, sold/reserved status, and named exceptions. Count units separately from listings, and uploads separately from complete galleries. Give the owner a short closeout: physical count, approved listing groups, draft IDs saved, already-live skips, and exact exceptions. Never infer a sold unit or a spare from a photo alone.
 
 ## Resume the draft queue with `continue`
 
